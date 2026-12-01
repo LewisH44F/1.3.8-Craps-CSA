@@ -46,22 +46,26 @@ public class JavaCraps {
                 
                 int currentRoll = 0;
                 
+
                 // TODO 4: De Morgan's Law
                 // Write a while loop condition that continues rolling as long as:
                 // currentRoll is NOT the point AND currentRoll is NOT 7.
                 // HINT: Use De Morgan's Law format: !(a || b) instead of (!a && !b)
-                boolean dcondition = ??;//Treat this as an if statement
+                boolean dcondition = !(currentRoll == point || currentRoll == 7);//Treat this as an if statement
                 while (dcondition) {
                     System.out.println("Press Enter to roll for the point...");
-                    input.nextLine(); 
-                    
+                    input.nextLine();
+
                     die1 = (int)(Math.random() * 6) + 1;
                     die2 = (int)(Math.random() * 6) + 1;
                     currentRoll = die1 + die2;
-                    
+
                     System.out.println("You rolled a " + currentRoll);
+
+                    // Re-check the condition with the new roll, or the loop never ends
+                    dcondition = !(currentRoll == point || currentRoll == 7);
                 }
-                
+
                 // Check why the loop stopped to determine win or loss
                 if (currentRoll == point) {
                     System.out.println("You hit the point! You win!");
@@ -69,10 +73,10 @@ public class JavaCraps {
                     System.out.println("7 Out! You lose.");
                 }
             }
-            
+
             System.out.print("\nDo you want to play again? (yes/no): ");
             String response = input.nextLine();
-            
+
             // TODO 5: String .equals() method
             // We cannot use == to compare Strings in Java because they are Objects.
             // Update the condition below to check if 'response' equals "yes".
