@@ -25,11 +25,6 @@ public class JavaCraps {
 
             int comeOutRoll = die1 + die2;
             System.out.println("You rolled a " + comeOutRoll);
-
-            
-            
-            int comeOutRoll = 7;
-            System.out.println("You rolled a " + comeOutRoll);
             
             // TODO 3: If / Else If Statements
             // Write the logic to check for a Pass (7 or 11) or a Crap (2, 3, or 12)
