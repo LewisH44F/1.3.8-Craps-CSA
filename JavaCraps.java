@@ -56,10 +56,7 @@ public class JavaCraps {
 
                     System.out.println("You rolled a " + currentRoll);
                 }
-                    // Re-check the condition with the new roll, or the loop never ends
-                    dcondition = !(currentRoll == point || currentRoll == 7);
-                }
-
+                    
                 // Check why the loop stopped to determine win or loss
                 if (currentRoll == point) {
                     System.out.println("You hit the point! You win!");
